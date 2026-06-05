@@ -22,6 +22,176 @@ const questions = [
     options: ["HTML", "CSS", "JavaScript", "SQL"],
     answer: "JavaScript",
   },
+  {
+    question: "What does HTML stand for?",
+    options: [
+      "Hyper Text Markup Language",
+      "High Text Machine Language",
+      "Hyper Transfer Markup Language",
+      "Home Tool Markup Language"
+    ],
+    answer: "Hyper Text Markup Language"
+  },
+  {
+    question: "Which tag is used to create a hyperlink in HTML?",
+    options: ["<link>", "<a>", "<href>", "<url>"],
+    answer: "<a>"
+  },
+  {
+    question: "Which CSS property changes text color?",
+    options: ["font-color", "text-color", "color", "foreground"],
+    answer: "color"
+  },
+  {
+    question: "Which CSS property is used to make text bold?",
+    options: ["font-style", "font-weight", "text-bold", "weight"],
+    answer: "font-weight"
+  },
+  {
+    question: "Which language is used to make web pages interactive?",
+    options: ["HTML", "CSS", "JavaScript", "SQL"],
+    answer: "JavaScript"
+  },
+  {
+    question: "How do you declare a variable in JavaScript?",
+    options: ["variable x", "v x", "let x", "int x"],
+    answer: "let x"
+  },
+  {
+    question: "Which symbol is used for comments in JavaScript?",
+    options: ["//", "#", "<!-- -->", "**"],
+    answer: "//"
+  },
+  {
+    question: "Which method displays data in the browser console?",
+    options: [
+      "console.print()",
+      "console.log()",
+      "print()",
+      "display()"
+    ],
+    answer: "console.log()"
+  },
+  {
+    question: "Which React hook is used for state management?",
+    options: [
+      "useFetch",
+      "useState",
+      "useRoute",
+      "useData"
+    ],
+    answer: "useState"
+  },
+  {
+    question: "Which company developed React?",
+    options: [
+      "Google",
+      "Microsoft",
+      "Facebook",
+      "Amazon"
+    ],
+    answer: "Facebook"
+  },
+  {
+    question: "What is JSX?",
+    options: [
+      "Java Syntax XML",
+      "JavaScript XML",
+      "JSON XML",
+      "Java Extended"
+    ],
+    answer: "JavaScript XML"
+  },
+  {
+    question: "Which hook is used for side effects in React?",
+    options: [
+      "useMemo",
+      "useEffect",
+      "useRef",
+      "useRoute"
+    ],
+    answer: "useEffect"
+  },
+  {
+    question: "Which command creates a Vite React project?",
+    options: [
+      "npm create vite@latest",
+      "npm start react",
+      "react new app",
+      "vite install"
+    ],
+    answer: "npm create vite@latest"
+  },
+  {
+    question: "Which CSS layout system is one-dimensional?",
+    options: [
+      "Grid",
+      "Flexbox",
+      "Table",
+      "Float"
+    ],
+    answer: "Flexbox"
+  },
+  {
+    question: "Which CSS property adds space inside an element?",
+    options: [
+      "margin",
+      "padding",
+      "spacing",
+      "gap"
+    ],
+    answer: "padding"
+  },
+  {
+    question: "Which JavaScript keyword creates a constant variable?",
+    options: [
+      "var",
+      "let",
+      "const",
+      "static"
+    ],
+    answer: "const"
+  },
+  {
+    question: "What is the default port of a Vite development server?",
+    options: [
+      "3000",
+      "8080",
+      "5173",
+      "5000"
+    ],
+    answer: "5173"
+  },
+  {
+    question: "Which HTML element is used for the largest heading?",
+    options: [
+      "<h6>",
+      "<head>",
+      "<h1>",
+      "<title>"
+    ],
+    answer: "<h1>"
+  },
+  {
+    question: "Which React hook is used to reference DOM elements?",
+    options: [
+      "useEffect",
+      "useRef",
+      "useState",
+      "useDom"
+    ],
+    answer: "useRef"
+  },
+  {
+    question: "Which CSS property is used to round corners?",
+    options: [
+      "corner-radius",
+      "border-radius",
+      "round",
+      "radius"
+    ],
+    answer: "border-radius"
+  }
 ];
 
 function App() {
